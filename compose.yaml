@@ -116,7 +116,7 @@ services:
 
   # PostgreSQL is the store (spec §7.2, ADR 0014): the server migrates it on start.
   db:
-    image: postgres:18
+    image: postgres:19
     restart: unless-stopped
     environment:
       POSTGRES_USER: overdrive
